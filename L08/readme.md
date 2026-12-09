@@ -1,4 +1,4 @@
-Parabolic type PDE Solution 
+Elliptic type PDE Solution 
 General solution
 Finite Difference Method solution
 
